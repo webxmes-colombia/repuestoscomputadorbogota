@@ -1,0 +1,56 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: tienda_db
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: tienda_db
+      MYSQL_USER: tienda
+      MYSQL_PASSWORD: tienda123
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      # -h 127.0.0.1 evita dar "healthy" mientras MySQL aún está en su arranque temporal
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot123"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: tienda_phpmyadmin
+    environment:
+      PMA_HOST: db
+    ports:
+      - "8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    build: .
+    container_name: tienda_api
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_USER: tienda
+      DB_PASSWORD: tienda123
+      DB_NAME: tienda_db
+      AUTH_SECRET_KEY: ${AUTH_SECRET_KEY:-desarrollo-local-cambiar-antes-de-publicar}
+      INVOICE_API_URL: ${INVOICE_API_URL:-}
+      INVOICE_API_TOKEN: ${INVOICE_API_TOKEN:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  mysql_data:

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <title>Demo del proyecto | Repuestos Computador Bogotá</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <style>
+    :root { --demo-ink:#10243a; --demo-blue:#294b78; --demo-paper:#f4f6f8; --demo-line:#dce3e9; --demo-accent:#b7e34a; }
+    body.demo-page { background:var(--demo-paper); color:var(--demo-ink); font-family:"Figtree",sans-serif; }
+    .demo-nav { background:var(--demo-ink); }
+    .demo-brand { color:#fff; text-decoration:none; font-weight:700; }
+    .demo-brand img { width:32px; height:32px; margin-right:.55rem; }
+    .demo-hero { padding:5.5rem 0 4.2rem; color:#fff; background:radial-gradient(circle at 82% 22%,#345a8d 0,transparent 30%),linear-gradient(125deg,#10243a,#183b66); }
+    .demo-hero h1 { max-width:850px; margin:.8rem 0 1rem; font:800 clamp(2.5rem,6vw,4.8rem)/.98 "Bricolage Grotesque",sans-serif; letter-spacing:-.045em; }
+    .demo-hero p { max-width:720px; color:#dce5f0; font-size:1.12rem; }
+    .demo-eyebrow { color:var(--demo-accent); font-size:.75rem; font-weight:700; letter-spacing:.16em; }
+    .demo-chip { display:inline-flex; margin:.25rem .35rem .25rem 0; padding:.45rem .75rem; border:1px solid #ffffff35; border-radius:999px; color:#e5edf7; font-size:.85rem; }
+    .demo-content { padding:3.5rem 0 5rem; }
+    .demo-section { margin-bottom:3.5rem; scroll-margin-top:2rem; }
+    .demo-section h2 { margin-bottom:.5rem; font:700 clamp(1.65rem,3vw,2.3rem) "Bricolage Grotesque",sans-serif; }
+    .demo-lead { max-width:780px; margin-bottom:1.5rem; color:#5c6875; }
+    .demo-card { height:100%; padding:1.35rem; border:1px solid var(--demo-line); border-radius:16px; background:#fff; box-shadow:0 12px 28px #10243a08; }
+    .demo-card h3 { margin:.15rem 0 .55rem; font-size:1.05rem; font-weight:700; }
+    .demo-card p { margin:0; color:#596674; line-height:1.65; }
+    .demo-icon { display:grid; width:38px; height:38px; margin-bottom:1rem; place-items:center; border-radius:12px; background:#eef3f8; color:var(--demo-blue); font-weight:800; }
+    .demo-table { overflow:hidden; border:1px solid var(--demo-line); border-radius:16px; background:white; }
+    .demo-table table { margin:0; }
+    .demo-table th { background:#edf2f6; color:#526171; font-size:.75rem; letter-spacing:.07em; text-transform:uppercase; }
+    .demo-table td,.demo-table th { padding:1rem; vertical-align:top; }
+    .demo-file { color:#193e6a; font:500 .82rem "IBM Plex Mono",monospace; overflow-wrap:anywhere; }
+    .demo-lines { display:inline-block; margin-top:.35rem; color:#687684; font:400 .76rem "IBM Plex Mono",monospace; }
+    .demo-flow { display:grid; grid-template-columns:repeat(4,1fr); gap:.7rem; }
+    .demo-step { padding:1.1rem; border-radius:14px; background:#fff; border:1px solid var(--demo-line); }
+    .demo-step strong { display:block; margin-bottom:.35rem; color:#183b66; }
+    .demo-step span { color:#647181; font-size:.9rem; }
+    .demo-note { padding:1rem 1.2rem; border-left:4px solid #8bb51e; border-radius:8px; background:#f0f6dd; color:#3f4d27; }
+    .demo-footer { padding:1.5rem 0; background:var(--demo-ink); color:#cbd6e3; font-size:.9rem; }
+    .demo-footer a { color:white; }
+    @media(max-width:767px) { .demo-hero{padding:4rem 0 3.5rem}.demo-flow{grid-template-columns:1fr 1fr}.demo-table td,.demo-table th{padding:.75rem;font-size:.88rem} }
+    @media(max-width:420px) { .demo-flow{grid-template-columns:1fr} }
+  </style>
+</head>
+<body class="demo-page">
+  <nav class="demo-nav py-3">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="demo-brand" href="/"><img src="assets/logo.svg" alt="">Repuestos Computador Bogotá</a>
+      <a class="btn btn-outline-light btn-sm" href="/">Volver a la tienda</a>
+    </div>
+  </nav>
+
+  <header class="demo-hero">
+    <div class="container">
+      <span class="demo-eyebrow">PRESENTACIÓN DEL PROYECTO</span>
+      <h1>Una tienda para aprender programación orientada a objetos.</h1>
+      <p>Este proyecto conecta una tienda, un panel de gestión y una API. Aquí puedes ubicar cada módulo y explicar cómo se aplican MVC, abstracción, herencia y polimorfismo en un caso real.</p>
+      <div><span class="demo-chip">Python · FastAPI</span><span class="demo-chip">MySQL</span><span class="demo-chip">HTML · CSS · JavaScript</span><span class="demo-chip">Docker</span></div>
+    </div>
+  </header>
+
+  <main class="demo-content">
+    <div class="container">
+      <section class="demo-section" id="arquitectura">
+        <h2>1. Arquitectura MVC</h2>
+        <p class="demo-lead">MVC separa las responsabilidades: el modelo representa y guarda los datos, la vista presenta la interfaz, y el controlador recibe solicitudes y coordina la respuesta.</p>
+        <div class="row g-3">
+          <div class="col-md-4"><article class="demo-card"><div class="demo-icon">M</div><h3>Modelo</h3><p>Reglas del negocio, clases y consultas a MySQL. Aquí viven productos, carrito, pedidos, usuarios y métodos de pago.</p><span class="demo-file">app/models/</span><br><span class="demo-lines">domain.py: 21, 79, 131, 138, 188<br>product_model.py: 6–80</span></article></div>
+          <div class="col-md-4"><article class="demo-card"><div class="demo-icon">V</div><h3>Vista</h3><p>Páginas que ven las personas y scripts que conectan los formularios con la API.</p><span class="demo-file">app/views/</span><br><span class="demo-lines">index.html · dashboard.html · login.html<br>js/app.js · js/dashboard.js</span></article></div>
+          <div class="col-md-4"><article class="demo-card"><div class="demo-icon">C</div><h3>Controlador</h3><p>Rutas HTTP: validan datos, verifican permisos, llaman al modelo y devuelven resultados al navegador.</p><span class="demo-file">app/controllers/</span><br><span class="demo-lines">store_controller.py: 46–161<br>dashboard_controller.py: 46–88</span></article></div>
+        </div>
+        <div class="demo-table mt-4"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Parte</th><th>Archivo de referencia</th><th>¿Qué debes mostrar?</th></tr></thead><tbody>
+          <tr><td>Inicio de la API</td><td><span class="demo-file">app/main.py</span><br><span class="demo-lines">líneas 12–21</span></td><td>Se crea FastAPI, se registran los controladores y se publican las vistas.</td></tr>
+          <tr><td>Conexión a MySQL</td><td><span class="demo-file">app/models/database.py</span><br><span class="demo-lines">líneas 9–32</span></td><td>Se configura la conexión y se maneja commit o rollback.</td></tr>
+          <tr><td>Datos de entrada</td><td><span class="demo-file">app/models/schemas.py</span><br><span class="demo-lines">líneas 11–35</span></td><td>Pydantic valida los datos del checkout y los productos administrados.</td></tr>
+        </tbody></table></div></div>
+      </section>
+
+      <section class="demo-section" id="poo">
+        <h2>2. Abstracción, herencia y polimorfismo</h2>
+        <p class="demo-lead">El ejemplo principal parte de los productos. Un contrato común permite manejar artículos generales, portátiles y teclados especializados a través de la misma interfaz.</p>
+        <div class="row g-3">
+          <div class="col-lg-4"><article class="demo-card"><div class="demo-icon">A</div><h3>Abstracción</h3><p><code>Producto</code> define información común y exige implementar <code>ficha()</code>. Al ser abstracta, representa lo esencial del concepto producto.</p><span class="demo-file">app/models/domain.py</span><br><span class="demo-lines">Producto: línea 79<br>contrato ficha(): línea 98</span></article></div>
+          <div class="col-lg-4"><article class="demo-card"><div class="demo-icon">H</div><h3>Herencia</h3><p><code>ProductoGeneral</code>, <code>Portatil</code> y <code>Teclado</code> heredan de <code>Producto</code>. Cada subtipo conserva lo común y agrega sus características.</p><span class="demo-file">app/models/domain.py</span><br><span class="demo-lines">ProductoGeneral: línea 132 · Portatil: 139 · Teclado: 159</span></article></div>
+          <div class="col-lg-4"><article class="demo-card"><div class="demo-icon">P</div><h3>Polimorfismo</h3><p>Los tres tipos implementan <code>ficha()</code> con resultados distintos. La tienda llama al mismo método sin preguntar el tipo concreto.</p><span class="demo-file">app/models/domain.py</span><br><span class="demo-lines">fichas: líneas 135, 153 y 173<br>demostración API: store_controller.py: 122–140</span></article></div>
+        </div>
+        <div class="demo-table mt-3"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Características del teclado</th><th>Archivo / línea</th><th>Aplicación</th></tr></thead><tbody>
+          <tr><td>Montaje, luz y equipos compatibles</td><td><span class="demo-file">app/models/domain.py: 159–177</span></td><td>La clase <code>Teclado</code> agrega estos datos y los muestra en su propia ficha.</td></tr>
+          <tr><td>Validación y guardado</td><td><span class="demo-file">app/models/schemas.py: 23–38</span><br><span class="demo-file">app/controllers/dashboard_controller.py: 30–51</span><br><span class="demo-file">app/models/product_model.py: 29–66</span></td><td>Los valida y persiste junto al resto del producto.</td></tr>
+          <tr><td>Formulario del panel</td><td><span class="demo-file">app/views/dashboard.html: 82, 95–97</span><br><span class="demo-file">app/views/js/dashboard.js: 174–185, 219–234</span></td><td>Al seleccionar Teclado aparecen y se requieren sus campos específicos.</td></tr>
+        </tbody></table></div></div>
+        <div class="demo-note mt-3"><strong>Cómo explicarlo:</strong> “Defino qué debe hacer todo producto en la clase abstracta; las clases hijas reutilizan sus datos y personalizan la ficha. Así puedo llamar al mismo método para distintos productos”.</div>
+      </section>
+
+      <section class="demo-section" id="abstraccion-pagos">
+        <h2>3. Abstracción en los métodos de pago</h2>
+        <p class="demo-lead">El checkout aplica la misma idea a los pagos: Nequi y Daviplata cumplen el contrato de una clase base, y cada clase presenta sus propias instrucciones.</p>
+        <div class="demo-table"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Elemento</th><th>Ubicación</th><th>Función</th></tr></thead><tbody>
+          <tr><td>Contrato abstracto <code>MetodoPago</code></td><td><span class="demo-file">app/models/payment_model.py</span><br><span class="demo-lines">línea 10</span></td><td>Declara el método obligatorio <code>instrucciones_pago(total)</code>.</td></tr>
+          <tr><td>Implementaciones concretas</td><td><span class="demo-file">app/models/payment_model.py</span><br><span class="demo-lines">PagoNequi: línea 20 · PagoDaviplata: línea 28</span></td><td>Responden al contrato con instrucciones diferentes.</td></tr>
+          <tr><td>Selección en la compra</td><td><span class="demo-file">app/controllers/store_controller.py</span><br><span class="demo-lines">checkout: líneas 92–114</span></td><td>El controlador obtiene la clase adecuada y ejecuta su método sin depender de sus detalles internos.</td></tr>
+        </tbody></table></div></div>
+      </section>
+
+      <section class="demo-section" id="funciones">
+        <h2>4. Módulos y funcionalidades</h2>
+        <p class="demo-lead">Estas son las rutas más rápidas para recorrer el programa en una presentación y localizar dónde está escrita cada función.</p>
+        <div class="demo-table"><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Funcionalidad</th><th>Archivo y líneas</th><th>Qué hace</th></tr></thead><tbody>
+          <tr><td>Catálogo y carrito</td><td><span class="demo-file">app/controllers/store_controller.py</span><br><span class="demo-lines">productos: 46–52 · carrito: 55–89</span></td><td>Consulta el catálogo y agrega, resta o quita productos del carrito.</td></tr>
+          <tr><td>Checkout y pedidos</td><td><span class="demo-file">app/controllers/store_controller.py: 92–114</span><br><span class="demo-file">app/models/order_model.py: 5–28</span></td><td>Valida el pedido, revisa existencias, guarda los artículos y actualiza el stock.</td></tr>
+          <tr><td>CRUD de productos</td><td><span class="demo-file">app/controllers/dashboard_controller.py: 52–88</span><br><span class="demo-file">app/models/product_model.py: 26–80</span></td><td>Crear, consultar, editar y desactivar productos desde el panel.</td></tr>
+          <tr><td>Formulario del CRUD</td><td><span class="demo-file">app/views/dashboard.html: 77</span><br><span class="demo-file">app/views/js/dashboard.js: 73–248</span></td><td>La vista muestra la tabla y formulario; JavaScript envía cambios a la API.</td></tr>
+          <tr><td>Inicio de sesión y permisos</td><td><span class="demo-file">app/controllers/auth_controller.py: 14–21, 53–117</span><br><span class="demo-file">app/controllers/dashboard_controller.py: 14–16</span></td><td>Autentica cuentas, emite token y limita la gestión a roles autorizados.</td></tr>
+          <tr><td>Carga de imágenes</td><td><span class="demo-file">app/controllers/media_controller.py: 9–44</span></td><td>Comprueba tipo y tamaño antes de guardar la imagen del producto.</td></tr>
+          <tr><td>Factura electrónica (preparación)</td><td><span class="demo-file">app/models/invoice_model.py: 10–68</span></td><td>Prepara y envía un payload al endpoint configurado. El formato final depende del proveedor elegido.</td></tr>
+        </tbody></table></div></div>
+      </section>
+
+      <section class="demo-section" id="flujo">
+        <h2>5. Recorrido de una compra</h2>
+        <p class="demo-lead">Sigue el mismo producto a través de las capas para ver cómo se conectan la vista, el controlador y el modelo.</p>
+        <div class="demo-flow">
+          <div class="demo-step"><strong>01 · Vista</strong><span>La persona agrega productos en <code>index.html</code> y <code>js/app.js</code>.</span></div>
+          <div class="demo-step"><strong>02 · Controlador</strong><span><code>store_controller.py</code> recibe la solicitud y aplica las reglas.</span></div>
+          <div class="demo-step"><strong>03 · Modelo</strong><span><code>domain.py</code> calcula el carrito; <code>order_model.py</code> guarda el pedido.</span></div>
+          <div class="demo-step"><strong>04 · Base de datos</strong><span>MySQL conserva productos, pedidos e información asociada.</span></div>
+        </div>
+      </section>
+
+      <section class="demo-section" id="metaprogramacion">
+        <h2>6. Otros conceptos de programación</h2>
+        <div class="row g-3">
+          <div class="col-md-6"><article class="demo-card"><h3>Métodos mágicos y operadores</h3><p><code>Carrito</code> implementa <code>__len__</code>, <code>__iter__</code>, <code>__call__</code>, <code>__iadd__</code> y <code>__isub__</code>. <code>Dinero</code> redefine suma y comparación.</p><span class="demo-file">app/models/domain.py: 21–76, 188–257</span><br><span class="demo-lines">ejemplos visibles: meta_model.py: 62–77</span></article></div>
+          <div class="col-md-6"><article class="demo-card"><h3>Reflexión e introspección</h3><p>El laboratorio usa <code>getattr</code>, <code>setattr</code>, <code>vars()</code> e <code>inspect</code> para consultar objetos durante la ejecución.</p><span class="demo-file">app/models/meta_model.py: 11–59</span><br><span class="demo-lines">rutas de demostración: store_controller.py: 117–170</span></article></div>
+        </div>
+      </section>
+
+      <section class="demo-section mb-0" id="presentacion">
+        <h2>7. Orden sugerido para exponer</h2>
+        <div class="demo-card"><ol class="mb-0 ps-3">
+          <li class="mb-2">Presenta la tienda y el panel de gestión.</li>
+          <li class="mb-2">Explica MVC con <code>main.py</code>, un controlador, un modelo y una vista.</li>
+          <li class="mb-2">Abre <code>domain.py</code> y explica el contrato abstracto de <code>Producto</code>.</li>
+          <li class="mb-2">Compara las fichas de producto general, portátil y teclado: herencia y polimorfismo.</li>
+          <li class="mb-2">Muestra <code>payment_model.py</code> como segundo ejemplo de abstracción: Nequi y Daviplata.</li>
+          <li>Finaliza con el CRUD, el checkout y el recorrido de los datos hasta MySQL.</li>
+        </ol></div>
+      </section>
+    </div>
+  </main>
+  <footer class="demo-footer"><div class="container d-flex flex-wrap justify-content-between gap-2"><span>Demo del proyecto · Repuestos Computador Bogotá</span><a href="/">Volver a la tienda</a></div></footer>
+</body>
+</html>

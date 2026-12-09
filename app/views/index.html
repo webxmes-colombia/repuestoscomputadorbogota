@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repuestos Computador Bogota | Soporte It Bogota </title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css?v=product-popup-2" rel="stylesheet">
+  <meta name="theme-color" content="#04152b">
+</head>
+<body>
+  
+
+  <!-- Navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shop-nav">
+    <div class="container">
+      <a class="navbar-brand wordmark" href="#inicio"> 
+          <img class="brand-logo" src="assets/logo.svg" alt="Repuestos Computador Bogotá"></a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-2">
+        <button class="btn btn-cart" data-bs-toggle="offcanvas" data-bs-target="#carritoPanel" aria-label="Abrir carrito">
+          <i class="bi bi-bag"></i>
+          <span id="cartBadge" class="cart-badge">0</span>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-1" id="menu">
+        <ul class="navbar-nav ms-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#marcas">Marcas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#laboratorio">Laboratorio</a></li>
+          <li class="nav-item"><a class="nav-link" href="demo.html">Demo del proyecto</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Iniciar sesión</a></li>
+          <li class="nav-item"><a class="nav-link" href="/docs" target="_blank" rel="noopener">Documentación de la API</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+
+  <!-- Hero con parallax -->
+  <header id="inicio" class="hero">
+    <div class="layer layer-grid" data-speed="0.12"></div>
+    <div class="layer layer-blob" data-speed="0.22"></div>
+    <div class="float f1" data-speed="0.38" aria-hidden="true"><span>💻</span></div>
+    <div class="float f2" data-speed="0.55" aria-hidden="true"><span>🎧</span></div>
+    <div class="float f3" data-speed="0.30" aria-hidden="true"><span>⌚</span></div>
+    <div class="float f4" data-speed="0.48" aria-hidden="true"><span>🎮</span></div>
+
+    <div class="container hero-inner">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 hero-copy">
+          <h1>Cada compra pasa por un objeto de Python.</h1>
+          <p class="lead">El carrito de esta tienda es una instancia real de la clase <code>Carrito</code>. Agrega productos y mira cómo responden <code>len()</code>, <code>str()</code> y <code>carrito()</code>.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#productos" class="btn btn-signal btn-lg">Ver productos</a>
+            <a href="#laboratorio" class="btn btn-outline-light btn-lg">Abrir el laboratorio</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-speed="0.07">
+          <div class="live-term" role="region" aria-label="Estado del carrito en vivo">
+            <div class="live-head"><span class="pulse"></span>carrito en vivo</div>
+            <pre id="outHero" class="live-body"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Catálogo -->
+  <main>
+    <section id="marcas" class="brand-showcase" aria-labelledby="brandsTitle">
+      <div class="container brand-heading">
+        <div><span class="eyebrow">TECNOLOGÍA DE CONFIANZA</span><h2 id="brandsTitle">Marcas que encuentras aquí</h2></div>
+        <p>Computadores, componentes y accesorios de marcas reconocidas.</p>
+      </div>
+      <div class="brand-marquee" aria-label="Marcas disponibles en la tienda">
+        <div class="brand-track">
+          <div class="brand-set">
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Lenovo"><img src="https://cdn.simpleicons.org/lenovo/E2231A" alt=""><span>Lenovo</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos HP"><img src="https://cdn.simpleicons.org/hp/0096D6" alt=""><span>HP</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos ASUS"><img src="https://cdn.simpleicons.org/asus/000000" alt=""><span>ASUS</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Acer"><img src="https://cdn.simpleicons.org/acer/83B81A" alt=""><span>Acer</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Dell"><img src="https://cdn.simpleicons.org/dell/007DB8" alt=""><span>Dell</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Logitech"><img src="https://cdn.simpleicons.org/logitech/00B8FC" alt=""><span>Logitech</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Samsung"><img src="https://cdn.simpleicons.org/samsung/1428A0" alt=""><span>Samsung</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Intel"><img src="https://cdn.simpleicons.org/intel/0071C5" alt=""><span>Intel</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos AMD"><img src="https://cdn.simpleicons.org/amd/ED1C24" alt=""><span>AMD</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos NVIDIA"><img src="https://cdn.simpleicons.org/nvidia/76B900" alt=""><span>NVIDIA</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Kingston"><img src="https://cdn.simpleicons.org/kingstontechnology/CD1E25" alt=""><span>Kingston</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos MSI"><img src="https://cdn.simpleicons.org/msi/FF0000" alt=""><span>MSI</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Razer"><img src="https://cdn.simpleicons.org/razer/44D62C" alt=""><span>Razer</span></a>
+            <a class="brand-mark" href="#productos" aria-label="Ver productos Corsair"><img src="https://cdn.simpleicons.org/corsair/000000" alt=""><span>Corsair</span></a>
+          </div>
+          <div class="brand-set" aria-hidden="true">
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/lenovo/E2231A" alt=""><span>Lenovo</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/hp/0096D6" alt=""><span>HP</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/asus/000000" alt=""><span>ASUS</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/acer/83B81A" alt=""><span>Acer</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/dell/007DB8" alt=""><span>Dell</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/logitech/00B8FC" alt=""><span>Logitech</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/samsung/1428A0" alt=""><span>Samsung</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/intel/0071C5" alt=""><span>Intel</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/amd/ED1C24" alt=""><span>AMD</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/nvidia/76B900" alt=""><span>NVIDIA</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/kingstontechnology/CD1E25" alt=""><span>Kingston</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/msi/FF0000" alt=""><span>MSI</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/razer/44D62C" alt=""><span>Razer</span></a>
+            <a class="brand-mark" href="#productos" tabindex="-1"><img src="https://cdn.simpleicons.org/corsair/000000" alt=""><span>Corsair</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="catalog">
+      <div class="container">
+        <div class="row align-items-end g-3 mb-3">
+          <div class="col-lg-6">
+            <h2>Catálogo</h2>
+            <p class="text-muted mb-0">Los productos salen de MySQL. El orden lo resuelve Python con reflexión.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="d-flex gap-2 justify-content-lg-end flex-wrap">
+              <label class="visually-hidden" for="buscar">Buscar producto</label>
+              <input id="buscar" class="form-control search" type="search" placeholder="Buscar producto">
+              <label class="visually-hidden" for="ordenarPor">Ordenar por</label>
+              <select id="ordenarPor" class="form-select w-auto">
+                <option value="nombre">Nombre</option>
+                <option value="precio">Precio</option>
+                <option value="stock">Stock</option>
+                <option value="categoria">Categoría</option>
+              </select>
+              <button id="btnOrden" class="btn btn-outline-dark" aria-label="Invertir orden" title="Invertir orden"><i class="bi bi-sort-down"></i></button>
+            </div>
+          </div>
+        </div>
+        <p id="hintOrden" class="hint"></p>
+
+        <div id="chips" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+        <div id="grid" class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4"></div>
+      </div>
+    </section>
+
+    <!-- Banda parallax -->
+    <section class="band" aria-label="Promoción">
+      <div class="container">
+        <h2>10 % de descuento desde $300.000 COP</h2>
+        <p>El servidor compara dos objetos <code>Dinero</code> con <code>carrito() &gt;= Dinero(300000)</code>.</p>
+      </div>
+    </section>
+
+    <!-- Laboratorio -->
+    <section id="laboratorio" class="lab" data-bs-theme="dark">
+      <div class="container">
+        <h2>Laboratorio de metaprogramación</h2>
+        <p class="lab-intro">Todo lo que ves aquí lo calcula Python en este momento, sobre los mismos objetos que usa la tienda.</p>
+
+        <ul class="nav nav-pills lab-tabs mb-4" role="tablist">
+          <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-magicos" type="button" role="tab">Métodos mágicos</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-herencia" type="button" role="tab">Herencia y polimorfismo</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-pagos" type="button" role="tab">Abstracción: pagos</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-operadores" type="button" role="tab">Sobrecarga de operadores</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-reflexion" type="button" role="tab">Reflexión</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-introspeccion" type="button" role="tab">Introspección</button></li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade" id="tab-pagos" role="tabpanel">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-5">
+                <h3 class="h5">Un contrato, varias formas de pagar</h3>
+                <p id="textoPagos" class="text-secondary">La clase abstracta MetodoPago define el contrato instrucciones_pago(total). Cada forma de pago concreta responde a su manera.</p>
+                <p class="mb-0">Nequi y Daviplata son implementaciones de la abstracción y el polimorfismo. La tienda registra la opción y muestra instrucciones; no procesa pagos ni almacena claves o códigos.</p>
+              </div>
+              <div class="col-lg-7"><pre id="outPagos" class="terminal">Abre esta pestaña para ver las implementaciones.</pre></div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="tab-herencia" role="tabpanel">
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-5">
+                <h3 class="h5">Un mismo método, fichas especializadas</h3>
+                <p id="textoHerencia" class="text-secondary">Producto es abstracta y define los datos comunes y el contrato <code>ficha()</code>. Portatil y Teclado heredan y agregan sus propias características.</p>
+                <p class="mb-0">ProductoGeneral, Portatil y Teclado implementan <code>ficha()</code>. La tienda llama al mismo método y cada clase responde con sus propios datos: eso es polimorfismo.</p>
+              </div>
+              <div class="col-lg-7"><pre id="outHerencia" class="terminal">Abre esta pestaña para ver productos del catálogo.</pre></div>
+            </div>
+          </div>
+
+          <!-- Métodos mágicos -->
+          <div class="tab-pane fade show active" id="tab-magicos" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-lg-7"><pre id="outMagicos" class="terminal"></pre></div>
+              <div class="col-lg-5">
+                <dl class="concepts">
+                  <dt><code>__str__</code></dt><dd>Texto para personas. Es lo que imprime <code>str(carrito)</code>.</dd>
+                  <dt><code>__repr__</code></dt><dd>Texto para programadores. Muestra cómo reconstruir el objeto.</dd>
+                  <dt><code>__len__</code></dt><dd>Hace que <code>len(carrito)</code> cuente las unidades.</dd>
+                  <dt><code>__iter__</code></dt><dd>Permite recorrer el carrito con <code>for item in carrito</code>.</dd>
+                  <dt><code>__call__</code></dt><dd>Convierte el objeto en función: <code>carrito()</code> devuelve el total.</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+
+          <!-- Operadores -->
+          <div class="tab-pane fade" id="tab-operadores" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-lg-7"><pre id="outOperadores" class="terminal"></pre></div>
+              <div class="col-lg-5">
+                <p>La clase <code>Dinero</code> redefine los operadores para que sumar precios se lea como matemática normal.</p>
+                <p class="text-secondary mb-0">Con <code>__radd__</code>, la función <code>sum()</code> también funciona, porque empieza sumando <code>0 + Dinero</code>. Con <code>@total_ordering</code>, basta definir <code>__eq__</code> y <code>__lt__</code> para tener todas las comparaciones.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reflexión -->
+          <div class="tab-pane fade" id="tab-reflexion" role="tabpanel">
+            <div class="row g-4">
+              <div class="col-lg-5">
+                <p>Reflexión es usar el nombre de un atributo como texto, sin escribirlo en el código.</p>
+                <label class="form-label" for="refProducto">Producto</label>
+                <select id="refProducto" class="form-select mb-3"></select>
+                <label class="form-label" for="refAtributo">Atributo a consultar</label>
+                <select id="refAtributo" class="form-select mb-3">
+                  <option>nombre</option><option>precio</option><option>stock</option><option>categoria</option><option>descripcion</option>
+                </select>
+                <button id="btnReflexion" class="btn btn-signal">Ejecutar</button>
+              </div>
+              <div class="col-lg-7"><pre id="outReflexion" class="terminal"></pre></div>
+            </div>
+          </div>
+
+          <!-- Introspección -->
+          <div class="tab-pane fade" id="tab-introspeccion" role="tabpanel">
+            <p>Introspección es preguntarle a un objeto qué es y qué puede hacer. Python responde con <code>inspect</code>, <code>vars()</code> y <code>dir()</code>.</p>
+            <div class="row g-4">
+              <div class="col-lg-6"><div class="accordion" id="outIntrospeccion"></div></div>
+              <div class="col-lg-6"><pre id="outObjetos" class="terminal"></pre></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- <footer class="shop-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>metashop es un proyecto de clase para practicar metaprogramación en Python.</span>
+      <span><a href="http://localhost:8080" target="_blank" rel="noopener">phpMyAdmin</a> y <a href="/docs" target="_blank" rel="noopener">API docs</a></span>
+    </div>
+  </footer> -->
+  <footer class="shop-footer"><span>Repuestos Computador Bogotá</span><span>Catálogo y servicios técnicos</span></footer>
+  <!-- <script type="module" src="js/app.js"></script> -->
+</body>
+</html>
+  <!-- Carrito -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="carritoPanel" aria-labelledby="carritoTitulo">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="carritoTitulo">Tu carrito</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="flex-grow-1"></div>
+      <div class="cart-summary">
+        <div class="d-flex justify-content-between"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div id="rowDescuento" class="d-flex justify-content-between text-success d-none">
+          <span>Descuento <span id="descPct"></span></span><span id="cartDescuento"></span>
+        </div>
+        <div class="d-flex justify-content-between fw-bold fs-5 mt-1"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        <button id="btnCheckout" class="btn btn-signal w-100 mt-3" disabled>Finalizar compra</button>
+        <button id="btnVaciar" class="btn btn-link text-secondary w-100">Vaciar carrito</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detalle del producto -->
+  <div class="modal fade" id="productDetailModal" tabindex="-1" aria-labelledby="detailProductName" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content product-detail-modal">
+        <div class="modal-header">
+          <div><small id="detailProductReference" class="product-reference"></small><h2 class="modal-title h4 mb-0" id="detailProductName"></h2></div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar detalle"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4 align-items-start">
+            <div class="col-12"><div id="detailProductImage" class="detail-product-image"></div></div>
+            <div class="col-12">
+              <p id="detailProductDescription" class="text-secondary"></p>
+              <dl id="detailProductSpecs" class="detail-product-specs"></dl>
+              <div class="detail-price" id="detailProductPrice"></div>
+              <p class="detail-stock" id="detailProductStock"></p>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-light" data-bs-dismiss="modal">Seguir viendo</button>
+          <button type="button" id="detailAddButton" class="btn btn-signal detail-add-button" data-add=""><i class="bi bi-bag-plus me-1"></i>Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <form class="modal-content" id="checkoutForm">
+        <div class="modal-header">
+          <h5 class="modal-title" id="checkoutTitle">Finalizar compra</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-secondary small">El pedido se guarda en MySQL. Puedes verlo en phpMyAdmin, tabla <code>pedidos</code>.</p>
+          <label class="form-label" for="cliente">Nombre completo</label>
+          <input id="cliente" class="form-control mb-3" required minlength="3" autocomplete="name">
+          <label class="form-label" for="email">Correo electrónico</label>
+          <input id="email" type="email" class="form-control mb-3" required autocomplete="email">
+          <label class="form-label" for="metodoPago">Método de pago</label>
+          <select id="metodoPago" class="form-select mb-2">
+            <option value="nequi">Nequi</option>
+            <option value="daviplata">Daviplata</option>
+          </select>
+          <p class="form-text mb-3">Después de confirmar, la tienda te indicará cómo coordinar el pago.</p>
+          <hr>
+          <h6>Datos para la factura electrónica</h6>
+          <label class="form-label" for="tipoDocumento">Tipo de documento</label>
+          <select id="tipoDocumento" class="form-select mb-3" required>
+            <option value="CC">Cédula de ciudadanía</option><option value="NIT">NIT</option>
+            <option value="CE">Cédula de extranjería</option><option value="PASAPORTE">Pasaporte</option>
+          </select>
+          <label class="form-label" for="numeroDocumento">Número de documento</label>
+          <input id="numeroDocumento" class="form-control mb-3" required minlength="4" maxlength="30" autocomplete="off">
+          <label class="form-label" for="telefonoFacturacion">Teléfono</label>
+          <input id="telefonoFacturacion" type="tel" class="form-control mb-3" required minlength="7" maxlength="30" autocomplete="tel">
+          <label class="form-label" for="direccionFacturacion">Dirección</label>
+          <input id="direccionFacturacion" class="form-control mb-3" required minlength="5" maxlength="180" autocomplete="street-address">
+          <label class="form-label" for="ciudadFacturacion">Ciudad</label>
+          <input id="ciudadFacturacion" class="form-control mb-3" required minlength="2" maxlength="80" autocomplete="address-level2">
+          <label class="form-label" for="departamentoFacturacion">Departamento</label>
+          <input id="departamentoFacturacion" class="form-control mb-3" required minlength="2" maxlength="80" autocomplete="address-level1">
+          <div class="d-flex justify-content-between fw-bold"><span>Total a pagar</span><span id="checkoutTotal"></span></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-light" data-bs-dismiss="modal">Seguir comprando</button>
+          <button type="submit" class="btn btn-signal">Confirmar pedido</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toasts" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js?v=seo-image-1"></script>
+</body>
+</html>
